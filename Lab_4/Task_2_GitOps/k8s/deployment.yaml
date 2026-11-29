@@ -12,6 +12,8 @@ spec:
     metadata:
       labels:
         app: library-app
+      annotations:
+        lab4/config-version: "v2"
     spec:
       containers:
         - name: app
