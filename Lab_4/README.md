@@ -1,7 +1,9 @@
 # Lab 4 – Advanced Deployment Strategies & Enterprise DevOps
 
 Student: Nitesh Sharma  
-Course: B.Tech Computer Science and Engineering  
+Roll Number: 2301010151  
+Course: DevOps and Automation LAB  
+Course Code: ENSP461  
 University: K.R. Mangalam University
 
 This repository contains reproducible implementations and actual evidence for Disaster Recovery, GitOps delivery, Vault secret management, and NGINX canary deployment. Blue-Green is studied theoretically in Task 3 and was not implemented.

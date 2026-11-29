@@ -92,7 +92,7 @@ endobj
 endobj
 13 0 obj
 <<
-/Author (Nitesh Sharma) /CreationDate (D:20261129160257+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261129160257+05'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+/Author (Nitesh Sharma) /CreationDate (D:20261129161056+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261129161056+05'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
   /Subject (Lab 4 \205 Advanced Deployment Strategies & Enterprise DevOps) /Title (Task 5 - Canary Deployment) /Trapped /False
 >>
 endobj
@@ -103,10 +103,10 @@ endobj
 endobj
 15 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 699
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 751
 >>
 stream
-Gatn#_2b!=&;KX9`LNs8da$Rd2Kj#p1p*cqgMOgaH?"d7Vue,-U?:jpY_7ZVYc:Za5dGmcI.ND9$H0Wbq*lgK>mRn]-r:-,0;':FK_I/.]rd%jUI&_25S7?Z5UD4e0`U?J+=Ilb9*SXo0=^I<$A*>0ibW9;$a1!]TW$o:2E:QX"+U?/\6_F)`%D?pk]=ilKIKU_btm9eK/!]$Q@"faFp[VS^>9i-RoQ\k$<,V;YpI&7=]X3"09XaEao5LN^4u,9KPtU[o0eN[='YA24dak'4^7I4RF3Yn>./r8P`g'"k&l5SZkI7=dS0E$,TuB*9cHXP##Y99-q,VUnSW.LPM)S`(.hH"3'uHn2%ASg#g#pN?OTm0\eDU)'2>EkJ1c9nL$Of\!Kfb)Y!WXWCUcBG4,24Wjo1M,CYN59R$u55LF_aQF;=IMO&SLRl9GjV/sPc,s5lBT89j=p6Xc]=M9Hn#2W#5!anqZIQrFWWg(+BR\akgQgFIMJ#ulekBq>oPbFaoXFhqTcm?Z&F[gh5oV?qWE.U0&`Yqea_3r4<X@<sQZ-lq>="8sG"FL*JiHO4nOToE),h5'klSQ/c[M02<,9]i"R36A8VoN?RYmc>D(k&_;A#Sd,H;]i>VDi6BM%[ZCOEK9P-A?f:,'McdaCG3d8X1NgM=I#nqg$qH=Zau(b'(WfmQ8a5F[M&)$!6`u:;u~>endstream
+Gatn$>E@2t'Z],,'^*T2ac:H2N,L8A0d7gk2d^1]aO]tbV%EIr4"[;96Am16OuA`"bO>@)H\MNDMj3s9%.NJugCFDm"ofq]N]?f4R.u=$!-se7W<%8O1JIm!J[L*Ka$BcY+AA3!^]e2!1BoQ>c4LeNXU(5F._LO)&RSVU&M#O0o9l]g#>u_r8Z4t79.n&A@5p,?^u5Np&k9^R,V'hLHb5-_@r.>KQ?d(_]+43<?GRo/D77R'STQ97YFF?`n:-#hVI4'aU)7mh76AoPX=]Nga#>A<mG_,^*i;J#_O[('%AY2U_01@PfBkURLa$9\#$eT&'KT)X&.qZ^[hli!np=lQYcL]lTcVoG-0&hJacR92FAjr#)n=I/NJWsO>^T<Sf,r*t/A&DtLIuGfEc^N[(f%`$qbt.aCl*":C_DpPDm\h4=4Hs3WJFrX4kZsL:qAR[2r1`(R+Jpq1UG6AQ&/mW2eeRbZu=W?P7#NrAmQi5=7#j6HNT<WJX#.oRM0-Rq$Hk%(CZZ+5&cCn/,:eT%:L%7G4uEgB9U<3VJh7WVWX-9dp[p_IC_ic753K::H#g3U^WGr$.?V)`pLV&U_ch:*msk0j)gp\lo!I1C4JkW)"$oO2L1Z:0HE;_5[,+P5i%C`e^9@_V>h/B`bBCEFu!:I\SR/U%,/tG[([o^d.^!,SqI?<mDAdGNV45A&:?4Sg-d9BMe,Q%99L>s:\CtB<W&'Dn^5VH:6B>5s)PJ/Zk9<1@.44i=0t<~>endstream
 endobj
 16 0 obj
 <<
@@ -154,14 +154,14 @@ xref
 0000070863 00000 n 
 0000071206 00000 n 
 0000071291 00000 n 
-0000072081 00000 n 
-0000073830 00000 n 
-0000075402 00000 n 
-0000076821 00000 n 
+0000072133 00000 n 
+0000073882 00000 n 
+0000075454 00000 n 
+0000076873 00000 n 
 trailer
 <<
 /ID 
-[<9c9a4256f687e308d62c21382071dc68><9c9a4256f687e308d62c21382071dc68>]
+[<9777461d878adcbd21db7c6b46f9c8fc><9777461d878adcbd21db7c6b46f9c8fc>]
 % ReportLab generated PDF document -- digest (http://www.reportlab.com)
 
 /Info 13 0 R
@@ -169,5 +169,5 @@ trailer
 /Size 20
 >>
 startxref
-78964
+79016
 %%EOF

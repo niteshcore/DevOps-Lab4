@@ -8,7 +8,9 @@ from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer, PageBreak,
                                Preformatted, Image, Table, TableStyle, KeepTogether)
 
 STUDENT = "Nitesh Sharma"
-COURSE = "B.Tech Computer Science and Engineering"
+ROLL_NUMBER = "2301010151"
+COURSE = "DevOps and Automation LAB"
+COURSE_CODE = "ENSP461"
 UNIVERSITY = "K.R. Mangalam University"
 LAB = "Lab 4 – Advanced Deployment Strategies & Enterprise DevOps"
 
@@ -54,7 +56,9 @@ def cover(s, experiment, title, subtitle="Practical Report"):
             Spacer(1, 6*mm), Paragraph(title, s["TitleCenter"]), Spacer(1, 8*mm),
             Paragraph(subtitle, s["Meta"]), Spacer(1, 30*mm),
             Paragraph(f"<b>Student:</b> {STUDENT}", s["Meta"]),
+            Paragraph(f"<b>Roll Number:</b> {ROLL_NUMBER}", s["Meta"]),
             Paragraph(f"<b>Course:</b> {COURSE}", s["Meta"]),
+            Paragraph(f"<b>Course Code:</b> {COURSE_CODE}", s["Meta"]),
             Paragraph(f"<b>University:</b> {UNIVERSITY}", s["Meta"]),
             Paragraph(f"<b>Lab:</b> {LAB}", s["Meta"]), PageBreak()]
 

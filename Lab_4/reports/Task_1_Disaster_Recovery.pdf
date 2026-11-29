@@ -87,7 +87,7 @@ endobj
 endobj
 12 0 obj
 <<
-/Author (Nitesh Sharma) /CreationDate (D:20261129153449+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261129153449+05'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+/Author (Nitesh Sharma) /CreationDate (D:20261129161055+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261129161055+05'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
   /Subject (Lab 4 \205 Advanced Deployment Strategies & Enterprise DevOps) /Title (Task 1 - Disaster Recovery) /Trapped /False
 >>
 endobj
@@ -98,10 +98,10 @@ endobj
 endobj
 14 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 736
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 791
 >>
 stream
-Gatn#9okbt&;KZOME+[NV02`Rdp%$[p<_W=S'Y@m/o_1t0F<i>qsS;+K[>B?PmS-p0V3RHH,h7^rCr_nS,qD8nFcqb66Z13KHguS,Kuli)^%S+O<GaC0afEQ/T@Xsr\8@7#f;ft$="]#3+J&$i#GU6nnAPkTM;VOW:Pd]El=CSrdGYT]n!JGa!+J-`[-r_AMABd5CgXq8gV,WmZ!.l&uKiYc<i?m.TfZ(WGIaO&miDu<OUNoBk`":rl_0d%FHhbhUDt3Kd]DqF"o6<C_@-:AAqX-PiED,Z7/J0P_ApG?4N'c*!<VMDLN+=@M![u`Wk5N+R2-f64aaCnc%8U-F;SK>GR7u,LkO'VI@+G+ZY^;M/c/9#C,QSLe/uqq><hlmuQN:b;4$j&)c<=#+QaMr=gt]<!tmtAXYS4Y4a<f?.h1?#,Z*K8oG9bD4L'3n^>N'P5+!OQTs/JAR&DN8's^t0:Lc4/[Rd:P2k+!hj#hPhlOWq@=GTG\M/#g`b+V'D"==cm2<j%PB%D4OJu)R/p-i;HNB1PTiuXL3?ZnM*0<6f0NhAeV4XB(%:?;Q!h[raQ7H(=9Tba,5+e^c6I4.]3^4-CKfA6;nm,,HF1?Q2q%8.44PT5fBj&BRot.pUW0p:VBDoP`8WQ$5G6OJWX4T`]&`.Ej2jaBo/^s"H*;pP>,Btsr0l)t=+5*t1MN"mI:g@M\\fS1qa,RG%Zh#1-^Ds1r6\JJH"FgF&SUSQ~>endstream
+Gatn$:Qq54&B4*eME[k1Wcg/tH=k7C>tkg^h&%HI>\8,QU]apf.t7@(L^I!6WJXYH(%cVJhKo>YT`/?Ls""Aa&)mIW#)kqE".1>H_FGGs^"4=QS=p:?BL>5(JJb26J]Xfr!ltZ/6?/)X"A0g[#*b9iCg:/[Zra`g"O$d1h40;d#Ci>O7Cds!LrU[o&0[<<&B<(HZnEQ\46HqTo;t`!D@T%C?DY9d,m?u#bSG(.\K'JA-n/E0cD'+iP3nTYrYEAC&ABY4RY*RGdR\0b)V]rJel_ImRrVc.CGnmI;2Rq`k2cYUfWjAB8#tB]SJ8:J=N*P+(pNXh1I`4-j8HAGoLH[I/rM3=8#X%C9uV>p6:mnJi,qY8.e(j7J?hE@nboj^T9#/(W\\NYpY\60$CpS$r@S_Gko+s5nn=/9:!0!c1s)eO^qqeJD=.LXM4:>GQgG9gQstO9e]XT?Ch](]O,p$';-pWB.2iYY5ca4uTQfKon8H]N,ZGh[)/"+n6o2IG9%I]WSDn85>pkmu+G%m@5p_u;rRVF%bR6;j@)sCo$tYKIcisA^Z'kLfo:b/*C$NTW<4I;^e"t;ug[Mc,[Y%oMDE:Cg\4nnR="AOP`%N`)-fflbnj(dAC\I/2A#^1QI7F,mhF"lrEd(9eJ$Du-Ha"sIfG7>Q^uOAP"PT;`*E30omA#069^nCAn;tpKd#O]qA#YnD2OeloBmIli$uVR0/W'CXSk$cf*:5PM&9tM&_QI\`Vok<dV]d(^.(WN?.A+`"lfgI2s3R9'rg0h7>oTJ<!kmK$CV?V~>endstream
 endobj
 15 0 obj
 <<
@@ -148,14 +148,14 @@ xref
 0000077391 00000 n 
 0000077734 00000 n 
 0000077819 00000 n 
-0000078646 00000 n 
-0000080207 00000 n 
-0000081581 00000 n 
-0000082922 00000 n 
+0000078701 00000 n 
+0000080262 00000 n 
+0000081636 00000 n 
+0000082977 00000 n 
 trailer
 <<
 /ID 
-[<993784fc20c35c14307b5ec95fcecec3><993784fc20c35c14307b5ec95fcecec3>]
+[<29b6e0d53c41bed681b70627e07a229a><29b6e0d53c41bed681b70627e07a229a>]
 % ReportLab generated PDF document -- digest (http://www.reportlab.com)
 
 /Info 12 0 R
@@ -163,5 +163,5 @@ trailer
 /Size 19
 >>
 startxref
-84769
+84824
 %%EOF
