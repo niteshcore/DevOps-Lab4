@@ -1,9 +1,0 @@
-.DS_Store
-.vendor/
-**/__pycache__/
-**/*.pyc
-Task_2_GitOps/evidence/gitops-remote.git/
-Task_1_Disaster_Recovery/data/
-Task_1_Disaster_Recovery/backups/
-Task_4_Secret_Management/runtime/
-Task_5_Canary_Deployment/runtime/
